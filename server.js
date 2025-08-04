@@ -13,6 +13,8 @@ app.use('/api/auth', require('./routes/auth'));
 
 // Routes
 app.use('/api/auth', require('./routes/auth'));
+app.use('/api/users', require('./routes/user'));
+
 
 // MongoDB connection
 const connectDB = require('./config/db');
